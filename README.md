@@ -1,4 +1,4 @@
-# bcc
+# tcc
 
 [New Human Shell](https://github.com/new-human-shell)'s fork of
 [TinyCC](https://github.com/TinyCC/tinycc) for [ix](https://github.com/new-human-shell/ix).

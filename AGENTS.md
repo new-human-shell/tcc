@@ -1,6 +1,6 @@
-# bcc
+# tcc
 
-Keep `master` on `origin` (new-human-shell/bcc). TinyCC develops on
+Keep `master` on `origin` (new-human-shell/tcc). TinyCC develops on
 `upstream/mob`. For a new clone, set up the fetch remote with
 
     git remote add upstream https://github.com/TinyCC/tinycc.git
