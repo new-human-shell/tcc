@@ -5841,6 +5841,10 @@ ST_FUNC void unary(void)
             test_lvalue();
         if (vtop->sym)
           vtop->sym->a.addrtaken = 1;
+        /* A local VLA stores a pointer in its frame slot. Load it before
+           taking the address, or we return the address of the slot. */
+        if ((vtop->type.t & VT_VLA) && (vtop->r & VT_LVAL))
+            gv(RC_INT);
         mk_pointer(&vtop->type);
         gaddrof();
         break;
