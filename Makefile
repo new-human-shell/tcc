@@ -8,7 +8,7 @@ ifndef TOP
  INCLUDED = no
 endif
 
-ifeq ($(findstring $(MAKECMDGOALS),clean distclean),)
+ifeq ($(findstring $(MAKECMDGOALS),clean distclean db),)
  include $(TOP)/config.mak
 endif
 
@@ -131,6 +131,10 @@ TCCLIBS = $(LIBTCCDEF) $(LIBTCC) $(LIBTCC1)
 TCCDOCS = tcc.1 tcc-doc.html tcc-doc.info
 
 all: $(PROGS) $(TCCLIBS) $(TCCDOCS)
+
+.PHONY: db
+db:
+	@cat README.md
 
 # cross compiler targets to build
 TCC_X = i386 x86_64 i386-win32 x86_64-win32 x86_64-osx arm arm64 arm64-win32 arm-wince c67
